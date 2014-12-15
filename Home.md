@@ -7,11 +7,11 @@ Ausführbare Datei (.EXE, Win32) im Verzeichnis **/bin**, benötigt "default.job
 
 Auf der rechten Spalte der Github-Seite finden Sie den Button "Download ZIP". Dies lädt das komplette Projekt herunter einschl. Sourcen. Nach Entpacken findet sich das Windows-Executable (32 Bit) im Unterverzeichnis /bin.
 
-Sie können aber auch die Dateien auf
+Sie finden die ausführbare Datei (.EXE) auch auf
 
 https://github.com/heise/GRBLize/tree/master/bin
 
-Das Projekt befindet sich noch in Entwicklung, bitte auf evt. Updates prüfen. Die passende GRBL-Steuerplatine finden Sie in unserem Github-Repo GRBL-JOG.
+Das Projekt befindet sich noch in Entwicklung, bitte auf evt. Updates prüfen. Die passende GRBL-Steuerplatine finden Sie in unserem Github-Repo **[https://github.com/heise/GRBL-JOG](GRBL-JOG)**.
 
 ###CNC Control Software for GRBL Jogger Project
 
