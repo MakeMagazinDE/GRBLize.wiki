@@ -1,19 +1,42 @@
+![GitHub Logo](http://www.heise.de/make/icons/make_logo.png)
+
+Maker Media GmbH und c't, Heise Zeitschriften Verlag
+
+***
+
+#GRBLize V1.4
+
 ###CNC-Steuerung für GRBL-JOG Projekt
 
-Erstellt mit Delphi 2005 PE. Bitte beachten Sie unbedingt den Artikel in **[c't Hacks 4/2014](http://shop.heise.de/katalog/ct-hacks-4-2014)**. 
+Erstellt mit Delphi XE8 Starter. Bitte beachten Sie unbedingt den Artikel in **[c't Hacks 4/2014](http://shop.heise.de/katalog/ct-hacks-4-2014)**. 
 
-Ausführbare Datei (.EXE, Win32) im Verzeichnis **[/bin](https://github.com/heise/GRBLize/tree/master/bin)**, benötigt "default.job", ggf. die Beispiel-Plot-Dateien und 
-gegebenenfalls ftd2xx.dll, letzteres aber nur, falls nicht ohnehin schon im System vom FTDI-Treiber-Download 
-installiert.
+**Derzeit gibt es [Delphi 10.1 Berlin Starter](https://www.embarcadero.com/de/products/delphi/starter/promotional-download) kostenlos!** 
 
-Auf der rechten Spalte der Github-Seite finden Sie den Button "Download ZIP". Dies lädt das komplette Projekt herunter einschl. Sourcen. Nach Entpacken findet sich das Windows-Executable (32 Bit) im Unterverzeichnis /bin.
+Ausführbare Datei (.EXE, Win32) im Verzeichnis 
+**[/bin](https://github.com/heise/GRBLize/tree/master/bin)**, benötigt 
+"default.job", ggf. die Beispiel-Plot-Dateien und gegebenenfalls ftd2xx.dll, 
+letzteres aber nur, falls nicht ohnehin schon im System vom FTDI-Treiber-
+Download installiert.
+
+Auf der rechten Spalte der Github-Seite finden Sie den Button "Download ZIP". 
+Dies lädt das komplette Projekt herunter einschl. Sourcen. Nach Entpacken findet 
+sich das Windows-Executable (32 Bit) im Unterverzeichnis /bin.
 
 Das Projekt befindet sich noch in Entwicklung, bitte auf evt. Updates prüfen. 
-Die passende GRBL-Steuerplatine finden Sie in unserem Github-Repo **[GRBL-JOG](https://github.com/heise/GRBL-JOG)**.
+Die passende GRBL-Steuerplatine finden Sie in unserem Github-Repo **[GRBL-
+JOG](https://github.com/heise/GRBL-JOG)**. Die neueste Version unterstützt jetzt 
+auch GRBL 0.9j sowie GRBL auf Arduino und ähnlichen Boards.
 
 ###Version History
 
-- 0.96b: Latest build, bugfix on FTDI class, new Z Feed Scaling parameter for use with woodmill (otherwise Z feed will be too slow)
+- 1.5: Unterstützung für GRBL 1.1 kompilierbar, noch nicht vollständig getestet. 
+Binary ist für GRBL 0.9j. Korrekte Behandlung der File-XY-Offsets auch bei Roatation/Mirror, Pfade im 
+Drawing Window einzeln deaktivierbar. Instant-Mill-Funktionen für Kreise und Rechtecke ab Tool-Position.
+- 1.4: Stark umgebaute Programmstruktur. CANCEL funktioniert endlich wie es soll. Ausgabe optimiert. ATC getestet. PCB Import stark vereinfacht. 
+- 1.1b: Interface for pcb2gcode.exe in Utilities/Tools tab. Revised interpreter for excellon files. Added 2D G-Code and simple SVG import to interface with pcb2gcode.
+- 1.0b: Supports serial COM port as well as direct FTDI serial communications. Re-written robust protocol engine. New simulation for G-Codes as a finite elements model in 3 resolutions. Some bugs fixed. Suports GRBL 0.8x and new GRBL 0.9j. New on-screen jog pad for use with other boards than GRBL-JOG. Supports GRBL running on a plain Arduino.
+- 0.96d: On run, will keep Z up at park position height until first mill to clear work part. 
+- 0.96b: bugfix on FTDI class, new Z Feed Scaling parameter for use with woodmill (otherwise Z feed will be too slow)
 - 0.95b: First public beta
 - 0.94a: Internal alpha, some serious bugs
 
